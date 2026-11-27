@@ -207,24 +207,24 @@
             position: absolute;
             top: 43%;
             transform: translateY(-50%);
-            width: 228px;
+            width: 248px;
             z-index: 2;
             text-align: left;
-            background: rgba(15, 27, 53, 0.42);
+            background: rgba(15, 27, 53, 0.45);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.14);
             border-radius: 18px;
-            padding: 16px;
+            padding: 15px;
             box-shadow: 0 14px 35px rgba(0, 0, 0, 0.22);
             animation: badgeFloat 6s ease-in-out infinite;
         }
         .hero-side-rail.left {
-            left: 2.5%;
+            left: 2%;
             animation-delay: 0s;
         }
         .hero-side-rail.right {
-            right: 2.5%;
+            right: 2%;
             animation-delay: -3s;
         }
         .hero-rail-title {
@@ -236,10 +236,41 @@
             letter-spacing: 1.3px;
             text-transform: uppercase;
             color: #ffd700;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
         }
         .hero-side-rail.right .hero-rail-title {
             color: #38ef7d;
+        }
+        .hero-rail-sub {
+            font-size: 0.72rem;
+            color: rgba(255, 255, 255, 0.78);
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+        .hero-rail-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        .hero-rail-tag {
+            font-size: 0.67rem;
+            font-weight: 500;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: #f8fafc;
+            line-height: 1.35;
+        }
+        .hero-side-rail.left .hero-rail-tag.highlight {
+            background: rgba(255, 215, 0, 0.16);
+            border-color: rgba(255, 215, 0, 0.38);
+            color: #ffe875;
+        }
+        .hero-side-rail.right .hero-rail-tag.highlight {
+            background: rgba(56, 239, 125, 0.15);
+            border-color: rgba(56, 239, 125, 0.38);
+            color: #86efac;
         }
         .hero-rail-list {
             display: flex;
@@ -277,12 +308,12 @@
         .hero-mobile-expertise {
             display: none;
             margin: 22px auto 0;
-            max-width: 560px;
+            max-width: 600px;
             gap: 10px;
             text-align: left;
         }
         .hero-mini-card {
-            flex: 1 1 220px;
+            flex: 1 1 240px;
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.16);
             border-radius: 14px;
@@ -296,7 +327,7 @@
             letter-spacing: 1.1px;
             text-transform: uppercase;
             color: #ffd700;
-            margin-bottom: 4px;
+            margin-bottom: 6px;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -309,7 +340,7 @@
             color: rgba(255, 255, 255, 0.88);
             line-height: 1.45;
         }
-        @media (max-width: 1139.98px) {
+        @media (max-width: 1179.98px) {
             .hero-side-rail {
                 display: none;
             }
@@ -384,11 +415,19 @@
             line-height: 1;
         }
         .hero-stat .lbl {
-            font-size: 0.75rem;
-            opacity: 0.75;
+            font-size: 0.78rem;
+            font-weight: 600;
+            opacity: 0.92;
             letter-spacing: 1px;
             text-transform: uppercase;
-            margin-top: 4px;
+            margin-top: 6px;
+        }
+        .hero-stat .sublbl {
+            font-size: 0.68rem;
+            opacity: 0.7;
+            letter-spacing: 0.3px;
+            margin-top: 3px;
+            line-height: 1.3;
         }
         .hero-stat-divider {
             width: 1px;
@@ -1706,56 +1745,65 @@
 
         <!-- Left Side Rail: Mobile Apps Expertise -->
         <aside class="hero-side-rail left" aria-label="Mobile app expertise">
-            <div class="hero-rail-title"><i class="bi bi-phone-fill"></i> Mobile Apps</div>
-            <div class="hero-rail-list">
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-layers"></i> Flutter &amp; Dart</strong>
-                    <span>Android &amp; iOS Cross-Platform</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-diagram-3"></i> BLoC &amp; Clean Arch</strong>
-                    <span>Provider, MVVM &amp; Offline Sync</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-google-play"></i> Store Launches</strong>
-                    <span>6+ Live on Play &amp; App Store</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-cloud-check"></i> APIs &amp; AI Apps</strong>
-                    <span>Dio, Firebase &amp; Voice AI</span>
-                </div>
+            <div class="hero-rail-title"><i class="bi bi-phone-fill"></i> Mobile App Skills</div>
+            <div class="hero-rail-sub">End-to-end Android &amp; iOS apps from Figma to store release</div>
+            <div class="hero-rail-tags">
+                <span class="hero-rail-tag highlight">Flutter</span>
+                <span class="hero-rail-tag highlight">Dart</span>
+                <span class="hero-rail-tag">Android</span>
+                <span class="hero-rail-tag">iOS</span>
+                <span class="hero-rail-tag highlight">BLoC</span>
+                <span class="hero-rail-tag highlight">Provider</span>
+                <span class="hero-rail-tag">State Mgmt</span>
+                <span class="hero-rail-tag">MVVM</span>
+                <span class="hero-rail-tag">Clean Arch</span>
+                <span class="hero-rail-tag">SOLID</span>
+                <span class="hero-rail-tag">Dio</span>
+                <span class="hero-rail-tag">REST APIs</span>
+                <span class="hero-rail-tag">JSON</span>
+                <span class="hero-rail-tag">Hive</span>
+                <span class="hero-rail-tag">SharedPrefs</span>
+                <span class="hero-rail-tag">Offline Sync</span>
+                <span class="hero-rail-tag">Firebase</span>
+                <span class="hero-rail-tag">Payments</span>
+                <span class="hero-rail-tag">Figma UI</span>
+                <span class="hero-rail-tag">Responsive UI</span>
+                <span class="hero-rail-tag">Unit &amp; Widget Tests</span>
+                <span class="hero-rail-tag">Debugging</span>
+                <span class="hero-rail-tag">Perf Tuning</span>
+                <span class="hero-rail-tag highlight">Play Store</span>
+                <span class="hero-rail-tag highlight">App Store</span>
             </div>
         </aside>
 
         <!-- Right Side Rail: Website & Search Growth Expertise -->
         <aside class="hero-side-rail right" aria-label="Website and search growth expertise">
             <div class="hero-rail-title"><i class="bi bi-globe2"></i> Websites &amp; Growth</div>
-            <div class="hero-rail-list">
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-code-slash"></i> Website Development</strong>
-                    <span>Vue, Node, Express &amp; WordPress</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-graph-up-arrow"></i> SEO &bull; AEO &bull; GEO</strong>
-                    <span>Search, Answer &amp; AI Ranking</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-geo-alt-fill"></i> Google Business Profile</strong>
-                    <span>Local Maps &amp; Visibility Growth</span>
-                </div>
-                <div class="hero-rail-item">
-                    <strong><i class="bi bi-stars"></i> Full-Stack &amp; Cloud</strong>
-                    <span>AWS S3, SQL &amp; Claude AI</span>
-                </div>
+            <div class="hero-rail-sub">Modern websites, AI integration &amp; organic search visibility</div>
+            <div class="hero-rail-tags">
+                <span class="hero-rail-tag highlight">Website Dev</span>
+                <span class="hero-rail-tag">Vue.js</span>
+                <span class="hero-rail-tag">Vuetify</span>
+                <span class="hero-rail-tag">HTML5 &amp; CSS3</span>
+                <span class="hero-rail-tag">JavaScript</span>
+                <span class="hero-rail-tag">Node.js</span>
+                <span class="hero-rail-tag">Express</span>
+                <span class="hero-rail-tag">WordPress</span>
+                <span class="hero-rail-tag highlight">SEO</span>
+                <span class="hero-rail-tag highlight">AEO</span>
+                <span class="hero-rail-tag highlight">GEO</span>
+                <span class="hero-rail-tag highlight">Google Business Profile</span>
+                <span class="hero-rail-tag">Search Console</span>
+                <span class="hero-rail-tag">Analytics</span>
+                <span class="hero-rail-tag">AWS S3</span>
+                <span class="hero-rail-tag">SQL</span>
+                <span class="hero-rail-tag">Claude AI</span>
+                <span class="hero-rail-tag">Puppeteer</span>
             </div>
         </aside>
 
         <!-- Main content -->
         <div class="hero-content">
-            <div class="hero-status-pill" data-aos="fade-down">
-                <span class="status-dot"></span>
-                <span>Mobile Apps &times; Websites &times; SEO / AEO / GEO &times; AI</span>
-            </div>
             <h1 data-aos="fade-up">
                 <span class="white-text">I'm </span><span style="color:#ffd700;">Sadanand Gupta</span>
             </h1>
@@ -1777,12 +1825,39 @@
             <!-- Mobile & Tablet Expertise Summary (shown when side rails collapse) -->
             <div class="hero-mobile-expertise" data-aos="fade-up" data-aos-delay="400">
                 <div class="hero-mini-card">
-                    <div class="mini-label"><i class="bi bi-phone-fill"></i> Mobile Apps</div>
-                    <div class="mini-text">Flutter &amp; Dart &bull; Android &amp; iOS &bull; BLoC / Clean Arch &bull; Play &amp; App Store</div>
+                    <div class="mini-label"><i class="bi bi-phone-fill"></i> Mobile App Skills</div>
+                    <div class="hero-rail-tags">
+                        <span class="hero-rail-tag">Flutter</span>
+                        <span class="hero-rail-tag">Dart</span>
+                        <span class="hero-rail-tag">Android &amp; iOS</span>
+                        <span class="hero-rail-tag">BLoC</span>
+                        <span class="hero-rail-tag">Provider</span>
+                        <span class="hero-rail-tag">MVVM</span>
+                        <span class="hero-rail-tag">Clean Arch</span>
+                        <span class="hero-rail-tag">SOLID</span>
+                        <span class="hero-rail-tag">Dio &amp; REST APIs</span>
+                        <span class="hero-rail-tag">Hive &amp; SharedPrefs</span>
+                        <span class="hero-rail-tag">Offline Sync</span>
+                        <span class="hero-rail-tag">Firebase</span>
+                        <span class="hero-rail-tag">Payments</span>
+                        <span class="hero-rail-tag">Figma UI</span>
+                        <span class="hero-rail-tag">Unit &amp; Widget Tests</span>
+                        <span class="hero-rail-tag">Play &amp; App Store</span>
+                    </div>
                 </div>
                 <div class="hero-mini-card web">
                     <div class="mini-label"><i class="bi bi-globe2"></i> Websites &amp; Growth</div>
-                    <div class="mini-text">Full-Stack &amp; WordPress &bull; SEO &bull; AEO &bull; GEO &bull; Google Business Profile</div>
+                    <div class="hero-rail-tags">
+                        <span class="hero-rail-tag">Vue.js &amp; Vuetify</span>
+                        <span class="hero-rail-tag">Node.js &amp; Express</span>
+                        <span class="hero-rail-tag">WordPress</span>
+                        <span class="hero-rail-tag">SEO</span>
+                        <span class="hero-rail-tag">AEO</span>
+                        <span class="hero-rail-tag">GEO</span>
+                        <span class="hero-rail-tag">Google Business Profile</span>
+                        <span class="hero-rail-tag">AWS S3 &amp; SQL</span>
+                        <span class="hero-rail-tag">Claude AI</span>
+                    </div>
                 </div>
             </div>
 
@@ -1791,21 +1866,19 @@
                 <div class="hero-stat">
                     <div class="num">~3</div>
                     <div class="lbl">Years Exp.</div>
+                    <div class="sublbl">Mobile &amp; Web Dev</div>
                 </div>
                 <div class="hero-stat-divider"></div>
                 <div class="hero-stat">
-                    <div class="num">6+</div>
-                    <div class="lbl">Production Apps</div>
+                    <div class="num">7+</div>
+                    <div class="lbl">Mobile Apps</div>
+                    <div class="sublbl">Play Store / App Store Published</div>
                 </div>
                 <div class="hero-stat-divider"></div>
                 <div class="hero-stat">
-                    <div class="num">2</div>
-                    <div class="lbl">Platforms</div>
-                </div>
-                <div class="hero-stat-divider"></div>
-                <div class="hero-stat">
-                    <div class="num">100%</div>
-                    <div class="lbl">Passion</div>
+                    <div class="num">10+</div>
+                    <div class="lbl">Websites</div>
+                    <div class="sublbl">Company Live Projects</div>
                 </div>
             </div>
 
@@ -1867,7 +1940,7 @@
                 <div class="col-lg-7" data-aos="fade-left">
                     <h3 class="font-weight-bold mb-3" style="color: #1e3c72 !important;">Professional Summary</h3>
                     <p style="font-size: 1rem; line-height: 1.8; color: #555 !important; text-align: justify;">
-                        Flutter Developer with nearly <strong>3 years</strong> of commercial mobile development experience, including <strong>2.5+ years with Flutter and Dart</strong>, delivering <strong>6+ production Android and iOS apps</strong> on the Google Play Store and Apple App Store across enterprise and AI domains. Skilled in BLoC and Provider state management, Clean Architecture, MVVM, SOLID principles and scalable architecture, REST API integration with Dio, local storage (Hive, SharedPreferences), and unit and widget testing. Experienced in implementing pixel-accurate UIs from Figma designs with consistent behavior across devices and screen sizes, plus error handling and performance troubleshooting.
+                        Flutter Developer with nearly <strong>3 years</strong> of commercial mobile development experience, including <strong>2.5+ years with Flutter and Dart</strong>, delivering <strong>7+ production Android and iOS apps</strong> on the Google Play Store and Apple App Store across enterprise and AI domains. Skilled in BLoC and Provider state management, Clean Architecture, MVVM, SOLID principles and scalable architecture, REST API integration with Dio, local storage (Hive, SharedPreferences), and unit and widget testing. Experienced in implementing pixel-accurate UIs from Figma designs with consistent behavior across devices and screen sizes, plus error handling and performance troubleshooting.
                     </p>
                     <div class="about-info mt-4">
                         <div class="row">
@@ -1946,8 +2019,8 @@
                     <p>Production Android &amp; iOS apps engineered with clean modular layers, smooth animations, and reliable offline caching.</p>
                     <div class="bento-metric-row">
                         <div class="bento-metric">
-                            <strong>6+ Apps</strong>
-                            <span>Live on Stores</span>
+                            <strong>7+ Apps</strong>
+                            <span>Play &amp; App Store</span>
                         </div>
                         <div class="bento-metric">
                             <strong>2.5+ Yrs</strong>
