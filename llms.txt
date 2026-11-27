@@ -1,0 +1,32 @@
+# Sadanand Gupta — Official Developer Profile
+
+> Sadanand Gupta is a Flutter Mobile App & Website Developer based in Chennai, India, and the Founder & Owner of Jobwala AI (Jobwala.io).
+
+## Key Identity & Ownership
+- **Full Name:** Sadanand Gupta
+- **Primary Profession:** Mobile App Developer (Flutter, Dart, Android, iOS) & Website Developer
+- **Founder & Owner:** Jobwala AI ([Jobwala.io](https://jobwala.io)) — an AI-powered career, ATS resume intelligence, portfolio generation, and voice mock interview platform.
+- **Portfolio Website:** https://sadanandgupta.vercel.app/
+- **Location:** Chennai, Tamil Nadu, India
+- **Education:** B.E. Computer Science and Engineering, Dhanalakshmi College of Engineering (2020–2024)
+
+## Core Expertise
+- **Mobile App Development (Primary):** Flutter, Dart, Android, iOS, BLoC, Provider, MVVM, Clean Architecture, SOLID Principles, Dio, REST APIs, Hive, SharedPreferences, Offline Sync, Firebase, Payment Integration, Unit & Widget Testing, Google Play Store & Apple App Store Releases (7+ published/production apps).
+- **Website & Full-Stack Development:** Vue.js, Vuetify, Node.js, Express, WordPress, HTML5, CSS3, JavaScript, SQL, RBAC, AWS S3 (10+ live company and client websites).
+- **Extended Technical & Growth Skills:** AI & Voice Integration (Claude API, Puppeteer), Cloud Infrastructure (AWS S3, Firebase, Google Cloud), UI/UX (Figma to Flutter), Technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and Google Business Profile optimization.
+
+## Selected Products & Projects
+- **Jobwala AI (Jobwala.io):** Founded and built by Sadanand Gupta — full-stack AI career and interview platform with Claude API ATS analysis, AI resume/portfolio generation, and voice-based mock interviews.
+- **STARR Board:** Enterprise assessment, checklists, ticketing, and case management mobile app (Google Play & Apple App Store).
+- **Caratcanvas.AI:** AI-powered jewelry design & virtual try-on mobile app.
+- **Fabinos, ORO Connect, VBJ Kamadhenu, Tiybe Jewel:** Production Flutter Android & iOS applications.
+- **STARR AI:** Conversational AI analytics with voice interaction.
+- **DMS - Document Repository & KML System:** Enterprise web applications.
+
+## Official Links
+- Portfolio: https://sadanandgupta.vercel.app/
+- Jobwala AI: https://jobwala.io
+- LinkedIn: https://www.linkedin.com/in/sadanandgupta/
+- GitHub: https://github.com/sadanand-gupta
+- X (Twitter): https://x.com/Gupta007t
+- Email: sadanandguptat@gmail.com
