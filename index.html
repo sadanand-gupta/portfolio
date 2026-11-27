@@ -96,47 +96,236 @@
             justify-content: center;
             color: white;
             text-align: center;
+            background: linear-gradient(135deg, #0f1b35 0%, #1e3c72 40%, #2a5298 70%, #457efa 100%);
         }
-        .bg-video {
+
+        /* Animated gradient orbs */
+        .hero-orb {
             position: absolute;
-            top: 0;
-            left: 0;
-            min-width: 100%;
-            min-height: 100%;
-            object-fit: cover;
-            z-index: 0;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.25;
+            animation: orbFloat 10s ease-in-out infinite;
+            pointer-events: none;
         }
-        .hero::after {
-            content: '';
+        .hero-orb-1 {
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, #457efa, #1e3c72);
+            top: -150px; left: -100px;
+            animation-duration: 12s;
+        }
+        .hero-orb-2 {
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, #7b5ea7, #457efa);
+            bottom: -100px; right: -80px;
+            animation-duration: 9s;
+            animation-delay: -3s;
+        }
+        .hero-orb-3 {
+            width: 300px; height: 300px;
+            background: radial-gradient(circle, #38ef7d, #11998e);
+            top: 40%; left: 55%;
+            animation-duration: 14s;
+            animation-delay: -6s;
+        }
+        @keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33%       { transform: translate(30px, -40px) scale(1.05); }
+            66%       { transform: translate(-20px, 20px) scale(0.95); }
+        }
+
+        /* Dot-grid overlay */
+        .hero-grid {
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(30, 60, 114, 0.85), rgba(69, 126, 250, 0.75));
-            z-index: 1;
+            inset: 0;
+            background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+            background-size: 36px 36px;
+            pointer-events: none;
         }
+
+        /* Floating particles */
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.15);
+            animation: particleDrift linear infinite;
+        }
+        @keyframes particleDrift {
+            0%   { transform: translateY(100vh) scale(0); opacity: 0; }
+            10%  { opacity: 1; }
+            90%  { opacity: 1; }
+            100% { transform: translateY(-120px) scale(1); opacity: 0; }
+        }
+
+        /* Floating tech badges */
+        .hero-badge {
+            position: absolute;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 12px;
+            padding: 10px 16px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.85);
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            white-space: nowrap;
+            animation: badgeFloat ease-in-out infinite;
+            pointer-events: none;
+        }
+        .hero-badge i { font-size: 1rem; }
+        .hero-badge-1 { top: 20%; left: 6%;  animation-duration: 5s; animation-delay: 0s;    }
+        .hero-badge-2 { top: 35%; right: 6%; animation-duration: 6s; animation-delay: -1.5s; }
+        .hero-badge-3 { bottom: 28%; left: 8%;  animation-duration: 7s; animation-delay: -3s;  }
+        .hero-badge-4 { bottom: 22%; right: 7%; animation-duration: 5.5s; animation-delay: -2s; }
+        .hero-badge-5 { top: 15%; right: 20%; animation-duration: 6.5s; animation-delay: -4s; }
+        @keyframes badgeFloat {
+            0%, 100% { transform: translateY(0px); }
+            50%       { transform: translateY(-12px); }
+        }
+        @media (max-width: 768px) { .hero-badge { display: none; } }
+
+        /* Scroll indicator */
+        .hero-scroll {
+            position: absolute;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            opacity: 0.6;
+            animation: scrollBounce 2s ease-in-out infinite;
+        }
+        .hero-scroll span {
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #fff;
+        }
+        .hero-scroll-line {
+            width: 2px;
+            height: 36px;
+            background: linear-gradient(to bottom, #fff, transparent);
+            border-radius: 2px;
+        }
+        @keyframes scrollBounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50%       { transform: translateX(-50%) translateY(8px); }
+        }
+
+        /* Typewriter cursor */
+        .typed-cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.1em;
+            background: #ffd700;
+            margin-left: 4px;
+            vertical-align: middle;
+            border-radius: 2px;
+            animation: blink 0.8s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50%       { opacity: 0; }
+        }
+
+        /* Stats row */
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 36px;
+            flex-wrap: wrap;
+        }
+        .hero-stat {
+            text-align: center;
+        }
+        .hero-stat .num {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #ffd700;
+            line-height: 1;
+        }
+        .hero-stat .lbl {
+            font-size: 0.75rem;
+            opacity: 0.75;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+        .hero-stat-divider {
+            width: 1px;
+            background: rgba(255,255,255,0.2);
+            height: 48px;
+            align-self: center;
+        }
+        @media (max-width: 576px) {
+            .hero-stat-divider { display: none; }
+            .hero-stats { gap: 24px; }
+        }
+
         .hero-content {
             position: relative;
             z-index: 2;
-            padding: 100px 20px;
+            padding: 120px 20px 80px;
         }
         .hero-content h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 10px;
+            font-size: 3.2rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
         }
-        .hero-content .lead {
-            font-size: 1.4rem;
-            opacity: 0.9;
-            margin-bottom: 30px;
+        .hero-role {
+            font-size: 1.3rem;
+            opacity: 0.85;
+            margin-bottom: 28px;
+            min-height: 2em;
+            font-weight: 300;
+            letter-spacing: 0.5px;
         }
         .hero-content .btn-hero {
-            padding: 12px 36px;
+            padding: 13px 38px;
             border-radius: 50px;
-            font-weight: 500;
-            font-size: 1rem;
-            margin: 5px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin: 6px;
+            transition: all 0.3s;
+        }
+        .btn-hero-primary {
+            background: #ffd700;
+            color: #1e3c72 !important;
+            border: none;
+            box-shadow: 0 4px 20px rgba(255,215,0,0.35);
+        }
+        .btn-hero-primary:hover {
+            background: #ffec60;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255,215,0,0.5);
+            text-decoration: none;
+            color: #1e3c72 !important;
+        }
+        .btn-hero-outline {
+            background: transparent;
+            color: #fff !important;
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+        .btn-hero-outline:hover {
+            background: rgba(255,255,255,0.12);
+            border-color: #fff;
+            transform: translateY(-3px);
+            text-decoration: none;
+            color: #fff !important;
         }
 
         /* ===== Tool Slider ===== */
@@ -937,12 +1126,6 @@
             .section-header h2 {
                 font-size: 1.6rem;
             }
-            .bg-video {
-                display: none;
-            }
-            .hero {
-                background: linear-gradient(135deg, #1e3c72, #457efa);
-            }
         }
         @media (max-width: 576px) {
             .hero-content h1 {
@@ -981,17 +1164,67 @@
 
     <!-- Hero Section -->
     <div class="hero" id="home">
-        <video autoplay muted loop playsinline class="bg-video">
-            <source src="img/default.mp4" type="video/mp4">
-        </video>
+
+        <!-- Animated orbs -->
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+
+        <!-- Dot-grid overlay -->
+        <div class="hero-grid"></div>
+
+        <!-- Floating particles (JS generated) -->
+        <div class="hero-particles" id="heroParticles"></div>
+
+        <!-- Floating tech badges -->
+        <div class="hero-badge hero-badge-1"><i class="bi bi-phone"></i> Flutter Dev</div>
+        <div class="hero-badge hero-badge-2"><i class="bi bi-google-play"></i> Play Store</div>
+        <div class="hero-badge hero-badge-3"><i class="bi bi-cloud-check"></i> REST APIs</div>
+        <div class="hero-badge hero-badge-4"><i class="bi bi-apple"></i> App Store</div>
+        <div class="hero-badge hero-badge-5"><i class="bi bi-fire"></i> Firebase</div>
+
+        <!-- Main content -->
         <div class="hero-content">
+            <p class="mb-2" style="font-size:0.85rem; letter-spacing:3px; text-transform:uppercase; opacity:0.65;" data-aos="fade-down">Welcome to my portfolio</p>
             <h1 data-aos="fade-up">
-                <span class="white-text">Hello, I'm</span> <span class="text-warning">Sadanand Gupta</span>
+                <span class="white-text">I'm </span><span style="color:#ffd700;">Sadanand Gupta</span>
             </h1>
-            <p class="lead white-text" data-aos="fade-up" data-aos-delay="200">Flutter Developer | Mobile App Specialist</p>
-            <div data-aos="fade-up" data-aos-delay="400">
-                <a href="#projects" class="btn btn-light btn-hero text-primary font-weight-bold">View My Work</a>
-                <a href="#contact" class="btn btn-outline-light btn-hero">Get In Touch</a>
+            <div class="hero-role white-text" data-aos="fade-up" data-aos-delay="150">
+                <span id="heroTyped"></span><span class="typed-cursor"></span>
+            </div>
+            <p class="white-text mx-auto mb-4" style="max-width:520px; opacity:0.78; font-size:0.98rem; line-height:1.7;" data-aos="fade-up" data-aos-delay="250">
+                Building high-performance cross-platform apps for Android &amp; iOS with Flutter &amp; Dart — from concept to Play Store &amp; App Store.
+            </p>
+            <div data-aos="fade-up" data-aos-delay="350">
+                <a href="#projects" class="btn btn-hero btn-hero-primary">
+                    <i class="bi bi-grid-1x2 mr-2"></i>View My Work
+                </a>
+                <a href="#contact" class="btn btn-hero btn-hero-outline">
+                    <i class="bi bi-send mr-2"></i>Hire Me
+                </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="450">
+                <div class="hero-stat">
+                    <div class="num">2+</div>
+                    <div class="lbl">Years Exp.</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="num">6+</div>
+                    <div class="lbl">Apps Built</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="num">2</div>
+                    <div class="lbl">Platforms</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="num">100%</div>
+                    <div class="lbl">Passion</div>
+                </div>
             </div>
 
             <!-- Tool Slider -->
@@ -1031,6 +1264,12 @@
                 </div>
             </div>
         </div>
+
+        <!-- Scroll indicator -->
+        <a href="#about" class="hero-scroll">
+            <span>Scroll</span>
+            <div class="hero-scroll-line"></div>
+        </a>
     </div>
 
     <!-- About Section -->
@@ -1813,7 +2052,7 @@
                                     <button onclick="sendWhatsApp()" class="btn" style="background-color: #25D366; color: #fff; border-radius: 50px; padding: 10px 30px; border: none;">
                                         <i class="fab fa-whatsapp mr-1"></i> Send via WhatsApp
                                     </button>
-                                    <a href="https://drive.google.com/file/d/1qb4WrUjXifQshqgZqebrHdkZlHB1c6bX/view?usp=sharing"
+                                    <a href="https://drive.google.com/uc?export=download&id=1TUiuXfUBGt7TBb5JPqAWTmzG8rlz3xw-"
                                        class="btn btn-dark" style="border-radius: 50px; padding: 10px 30px;"
                                        download id="downloadBtn" onclick="showProcessingText()">
                                         <i class="bi bi-download mr-1"></i> Download CV
@@ -1965,6 +2204,56 @@
                 btn.innerHTML = '<i class="bi bi-download mr-1"></i> Download CV';
             }, 4000);
         }
+
+        // ===== Hero Typewriter =====
+        (function() {
+            var roles = [
+                'Flutter Developer',
+                'Mobile App Specialist',
+                'Cross-Platform Expert',
+                'Android & iOS Builder',
+                'REST API Integrator'
+            ];
+            var el = document.getElementById('heroTyped');
+            var ri = 0, ci = 0, deleting = false;
+            function tick() {
+                var current = roles[ri];
+                if (!deleting) {
+                    el.textContent = current.substring(0, ci + 1);
+                    ci++;
+                    if (ci === current.length) {
+                        deleting = true;
+                        setTimeout(tick, 1800);
+                        return;
+                    }
+                } else {
+                    el.textContent = current.substring(0, ci - 1);
+                    ci--;
+                    if (ci === 0) {
+                        deleting = false;
+                        ri = (ri + 1) % roles.length;
+                    }
+                }
+                setTimeout(tick, deleting ? 55 : 90);
+            }
+            setTimeout(tick, 800);
+        })();
+
+        // ===== Hero Particles =====
+        (function() {
+            var container = document.getElementById('heroParticles');
+            if (!container) return;
+            for (var i = 0; i < 22; i++) {
+                var p = document.createElement('div');
+                p.className = 'particle';
+                var size = Math.random() * 6 + 3;
+                var left = Math.random() * 100;
+                var dur  = Math.random() * 14 + 10;
+                var delay = Math.random() * 15;
+                p.style.cssText = 'width:' + size + 'px;height:' + size + 'px;left:' + left + '%;animation-duration:' + dur + 's;animation-delay:-' + delay + 's;';
+                container.appendChild(p);
+            }
+        })();
     </script>
 
     <!-- Lightbox Overlay -->
