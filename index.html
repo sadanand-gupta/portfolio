@@ -1149,6 +1149,279 @@
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
         }
 
+        /* ===== Hero Status Pill ===== */
+        .hero-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.4px;
+            color: rgba(255, 255, 255, 0.92) !important;
+            margin-bottom: 18px;
+            max-width: 100%;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .status-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #38ef7d;
+            box-shadow: 0 0 0 0 rgba(56, 239, 125, 0.7);
+            animation: pulseDot 2s infinite;
+            flex-shrink: 0;
+        }
+        @keyframes pulseDot {
+            0% { box-shadow: 0 0 0 0 rgba(56, 239, 125, 0.7); }
+            70% { box-shadow: 0 0 0 8px rgba(56, 239, 125, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(56, 239, 125, 0); }
+        }
+
+        /* ===== Gen-Z Bento Tech DNA Section ===== */
+        .bento-section {
+            position: relative;
+            background: radial-gradient(circle at 15% 20%, rgba(69, 126, 250, 0.16), transparent 40%),
+                        radial-gradient(circle at 85% 80%, rgba(56, 239, 125, 0.12), transparent 40%),
+                        linear-gradient(160deg, #090f22 0%, #0f1b35 55%, #132347 100%);
+            color: #e2e8f0;
+            overflow: hidden;
+        }
+        .bento-section .section-header h2 {
+            color: #fff !important;
+        }
+        .bento-section .section-header h2::after {
+            background: linear-gradient(90deg, #ffd700, #38ef7d, #457efa);
+            width: 84px;
+        }
+        .bento-section .section-header p {
+            color: rgba(226, 232, 240, 0.75) !important;
+        }
+        .bento-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: rgba(69, 126, 250, 0.15);
+            border: 1px solid rgba(114, 160, 255, 0.35);
+            color: #93c5fd;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            gap: 18px;
+        }
+        .bento-card {
+            position: relative;
+            background: rgba(255, 255, 255, 0.045);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 24px;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+            min-width: 0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(125, 175, 255, 0.45);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+        }
+        .bento-card.is-highlighted {
+            border-color: #ffd700;
+            box-shadow: 0 0 0 1px rgba(255, 215, 0, 0.35), 0 18px 40px rgba(69, 126, 250, 0.25);
+        }
+        .bento-card.is-dimmed {
+            opacity: 0.48;
+        }
+        .bento-span-7 { grid-column: span 7; }
+        .bento-span-5 { grid-column: span 5; }
+        .bento-span-4 { grid-column: span 4; }
+        .bento-span-8 { grid-column: span 8; }
+        .bento-span-12 { grid-column: span 12; }
+
+        .bento-tag {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.72rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #38ef7d;
+            margin-bottom: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .bento-card h4 {
+            color: #fff !important;
+            font-weight: 700;
+            font-size: 1.18rem;
+            margin-bottom: 8px;
+        }
+        .bento-card p {
+            color: rgba(226, 232, 240, 0.78) !important;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        .bento-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: auto;
+        }
+        .bento-pill {
+            font-size: 0.76rem;
+            font-weight: 500;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #f1f5f9;
+            white-space: normal;
+            max-width: 100%;
+        }
+        .bento-metric-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .bento-metric {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 12px;
+            padding: 10px 14px;
+            flex: 1 1 110px;
+        }
+        .bento-metric strong {
+            display: block;
+            font-size: 1.25rem;
+            color: #ffd700;
+            line-height: 1.1;
+        }
+        .bento-metric span {
+            font-size: 0.73rem;
+            color: rgba(226, 232, 240, 0.72);
+        }
+
+        /* Interactive Terminal Card */
+        .dev-terminal {
+            background: rgba(6, 10, 24, 0.88);
+            border: 1px solid rgba(99, 149, 255, 0.25);
+        }
+        .terminal-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-bottom: 14px;
+            margin-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            flex-wrap: wrap;
+        }
+        .terminal-dots {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .terminal-dots span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .terminal-title {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.74rem;
+            color: rgba(226, 232, 240, 0.65);
+        }
+        .domain-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 14px;
+        }
+        .domain-tab {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: #cbd5e1;
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 0.76rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .domain-tab:hover {
+            border-color: #60a5fa;
+            color: #fff;
+        }
+        .domain-tab.active {
+            background: linear-gradient(135deg, #457efa, #38ef7d);
+            border-color: transparent;
+            color: #091024;
+            font-weight: 700;
+        }
+        .terminal-body {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.8rem;
+            line-height: 1.65;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 12px;
+            padding: 14px 16px;
+            color: #e2e8f0;
+            overflow-x: auto;
+            word-break: break-word;
+            margin-top: auto;
+        }
+        .term-cmd { color: #38ef7d; }
+        .term-key { color: #93c5fd; }
+        .term-str { color: #ffd700; }
+        .term-muted { color: #94a3b8; }
+
+        @media (max-width: 991.98px) {
+            .bento-span-7,
+            .bento-span-5,
+            .bento-span-8 {
+                grid-column: span 12;
+            }
+            .bento-span-4 {
+                grid-column: span 6;
+            }
+        }
+        @media (max-width: 767.98px) {
+            .bento-grid {
+                gap: 14px;
+            }
+            .bento-span-4 {
+                grid-column: span 12;
+            }
+            .bento-card {
+                padding: 20px 18px;
+                border-radius: 16px;
+            }
+            .hero-status-pill {
+                font-size: 0.72rem;
+                padding: 6px 14px;
+            }
+        }
+
         /* ===== Back to Top ===== */
         .back-to-top {
             position: fixed;
@@ -1319,6 +1592,7 @@
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ml-auto mr-3">
                 <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#tech-dna" class="nav-item nav-link">Tech DNA</a>
                 <a href="#skills" class="nav-item nav-link">Skills</a>
                 <a href="#experience" class="nav-item nav-link">Experience</a>
                 <a href="#projects" class="nav-item nav-link">Projects</a>
@@ -1352,7 +1626,10 @@
 
         <!-- Main content -->
         <div class="hero-content">
-            <p class="mb-2 white-text" style="font-size:0.85rem; letter-spacing:3px; text-transform:uppercase; opacity:0.65;" data-aos="fade-down">Welcome to my portfolio</p>
+            <div class="hero-status-pill" data-aos="fade-down">
+                <span class="status-dot"></span>
+                <span>Shipping across Mobile &times; Web &times; AI &times; Cloud</span>
+            </div>
             <h1 data-aos="fade-up">
                 <span class="white-text">I'm </span><span style="color:#ffd700;">Sadanand Gupta</span>
             </h1>
@@ -1479,6 +1756,130 @@
                             </div>
                             <div class="col-sm-6">
                                 <h6><strong>GitHub:</strong> <a href="https://github.com/sadanand-gupta" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right"></i></a></h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-Domain Tech DNA (Gen-Z Bento Showcase) -->
+    <section class="py-5 bento-section" id="tech-dna">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="bento-eyebrow"><i class="bi bi-lightning-charge-fill"></i> Multi-Domain Builder</div>
+                <h2>Full-Spectrum Tech DNA</h2>
+                <p>One engineer across mobile, web, AI, cloud, UI/UX, and SEO — click a domain in the terminal to explore my stack</p>
+            </div>
+
+            <div class="bento-grid" data-aos="fade-up" data-aos-delay="150">
+                <!-- Tile 1: Interactive Terminal -->
+                <div class="bento-card dev-terminal bento-span-7">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span style="background:#ff5f57;"></span>
+                            <span style="background:#febc2e;"></span>
+                            <span style="background:#28c840;"></span>
+                        </div>
+                        <span class="terminal-title">sadanand.dev &mdash; tech-stack</span>
+                    </div>
+                    <div class="domain-tabs" role="tablist" aria-label="Tech domain filter">
+                        <button type="button" class="domain-tab active" data-domain="all">All Fields</button>
+                        <button type="button" class="domain-tab" data-domain="mobile">Mobile</button>
+                        <button type="button" class="domain-tab" data-domain="ai">AI &amp; Voice</button>
+                        <button type="button" class="domain-tab" data-domain="web">Full-Stack Web</button>
+                        <button type="button" class="domain-tab" data-domain="cloud">Cloud &amp; Data</button>
+                        <button type="button" class="domain-tab" data-domain="design">UI/UX &amp; SEO</button>
+                    </div>
+                    <div class="terminal-body" id="techTerminalOutput">
+                        <div><span class="term-cmd">$ sadanand --profile all</span></div>
+                        <div><span class="term-muted">// End-to-end builder shipping fast, scalable products</span></div>
+                        <div><span class="term-key">role</span>: <span class="term-str">"Mobile + Full-Stack + AI Developer"</span>,</div>
+                        <div><span class="term-key">superpower</span>: <span class="term-str">"Idea &rarr; Figma &rarr; API &rarr; Cloud &rarr; Store Launch"</span>,</div>
+                        <div><span class="term-key">domains</span>: [<span class="term-str">"Flutter/iOS/Android"</span>, <span class="term-str">"Claude &amp; Voice AI"</span>, <span class="term-str">"Vue/Node"</span>, <span class="term-str">"AWS/Firebase"</span>, <span class="term-str">"SEO"</span>]</div>
+                    </div>
+                </div>
+
+                <!-- Tile 2: Mobile Engineering -->
+                <div class="bento-card bento-span-5" data-bento-domain="mobile">
+                    <span class="bento-tag"><i class="bi bi-phone-fill"></i> 01 / Mobile First</span>
+                    <h4>Cross-Platform App Engineering</h4>
+                    <p>Production Android &amp; iOS apps engineered with clean modular layers, smooth animations, and reliable offline caching.</p>
+                    <div class="bento-metric-row">
+                        <div class="bento-metric">
+                            <strong>6+ Apps</strong>
+                            <span>Live on Stores</span>
+                        </div>
+                        <div class="bento-metric">
+                            <strong>2.5+ Yrs</strong>
+                            <span>Flutter &amp; Dart</span>
+                        </div>
+                    </div>
+                    <div class="bento-pills">
+                        <span class="bento-pill">Flutter &amp; Dart</span>
+                        <span class="bento-pill">BLoC / Provider</span>
+                        <span class="bento-pill">Clean Architecture</span>
+                        <span class="bento-pill">MVVM</span>
+                        <span class="bento-pill">Play &amp; App Store</span>
+                    </div>
+                </div>
+
+                <!-- Tile 3: AI & Automation -->
+                <div class="bento-card bento-span-4" data-bento-domain="ai">
+                    <span class="bento-tag"><i class="bi bi-stars"></i> 02 / AI &amp; Automation</span>
+                    <h4>Gen-AI &amp; Voice Workflows</h4>
+                    <p>Built conversational AI analytics, live virtual try-on jewelry generation, ATS resume intelligence, and automated PDF pipelines.</p>
+                    <div class="bento-pills">
+                        <span class="bento-pill">Claude API</span>
+                        <span class="bento-pill">Voice AI</span>
+                        <span class="bento-pill">AI Image Gen</span>
+                        <span class="bento-pill">Puppeteer</span>
+                    </div>
+                </div>
+
+                <!-- Tile 4: Full-Stack Web -->
+                <div class="bento-card bento-span-4" data-bento-domain="web">
+                    <span class="bento-tag"><i class="bi bi-code-square"></i> 03 / Full-Stack Web</span>
+                    <h4>Modern Web &amp; APIs</h4>
+                    <p>Delivered enterprise dashboards, document management systems, and career platforms from frontend UI to RBAC-enforced backend APIs.</p>
+                    <div class="bento-pills">
+                        <span class="bento-pill">Vue.js &amp; Vuetify</span>
+                        <span class="bento-pill">Node.js &amp; Express</span>
+                        <span class="bento-pill">REST APIs</span>
+                        <span class="bento-pill">RBAC Security</span>
+                    </div>
+                </div>
+
+                <!-- Tile 5: Cloud & Data -->
+                <div class="bento-card bento-span-4" data-bento-domain="cloud">
+                    <span class="bento-tag"><i class="bi bi-cloud-check-fill"></i> 04 / Cloud &amp; Data</span>
+                    <h4>Storage, Sync &amp; Scale</h4>
+                    <p>Real-time cloud sync with AWS S3, Firebase Auth, Google Cloud, SQL databases, and resilient offline-first local storage.</p>
+                    <div class="bento-pills">
+                        <span class="bento-pill">AWS S3</span>
+                        <span class="bento-pill">Firebase</span>
+                        <span class="bento-pill">Google Cloud</span>
+                        <span class="bento-pill">SQL &amp; Hive</span>
+                    </div>
+                </div>
+
+                <!-- Tile 6: Design, QA & Growth -->
+                <div class="bento-card bento-span-12" data-bento-domain="design">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7 mb-3 mb-lg-0">
+                            <span class="bento-tag"><i class="bi bi-palette-fill"></i> 05 / UI/UX &times; QA &times; Growth</span>
+                            <h4>Pixel-Accurate Craft, Testing &amp; SEO</h4>
+                            <p class="mb-0">Translating Figma designs into responsive cross-device interfaces backed by unit &amp; widget testing, Git CI/CD workflows, WordPress optimization, and technical SEO (-30% load time, +20% organic traffic).</p>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="bento-pills justify-content-lg-end">
+                                <span class="bento-pill">Figma to Code</span>
+                                <span class="bento-pill">Responsive Systems</span>
+                                <span class="bento-pill">Unit &amp; Widget Tests</span>
+                                <span class="bento-pill">WordPress</span>
+                                <span class="bento-pill">SEO &amp; Analytics</span>
+                                <span class="bento-pill">Git &amp; CI/CD</span>
                             </div>
                         </div>
                     </div>
@@ -2613,6 +3014,80 @@
                 btn.innerHTML = '<i class="bi bi-download mr-1"></i> Download CV';
             }, 4000);
         }
+
+        // ===== Tech DNA Interactive Terminal =====
+        (function () {
+            var tabs = document.querySelectorAll('.domain-tab');
+            var cards = document.querySelectorAll('[data-bento-domain]');
+            var output = document.getElementById('techTerminalOutput');
+            if (!tabs.length || !output) return;
+
+            var snippets = {
+                all: [
+                    '<span class="term-cmd">$ sadanand --profile all</span>',
+                    '<span class="term-muted">// End-to-end builder shipping fast, scalable products</span>',
+                    '<span class="term-key">role</span>: <span class="term-str">"Mobile + Full-Stack + AI Developer"</span>,',
+                    '<span class="term-key">superpower</span>: <span class="term-str">"Idea &rarr; Figma &rarr; API &rarr; Cloud &rarr; Store Launch"</span>,',
+                    '<span class="term-key">domains</span>: [<span class="term-str">"Flutter/iOS/Android"</span>, <span class="term-str">"Claude &amp; Voice AI"</span>, <span class="term-str">"Vue/Node"</span>, <span class="term-str">"AWS/Firebase"</span>, <span class="term-str">"SEO"</span>]'
+                ],
+                mobile: [
+                    '<span class="term-cmd">$ sadanand --stack mobile</span>',
+                    '<span class="term-key">framework</span>: <span class="term-str">"Flutter &amp; Dart (Android + iOS)"</span>,',
+                    '<span class="term-key">architecture</span>: [<span class="term-str">"BLoC"</span>, <span class="term-str">"Provider"</span>, <span class="term-str">"Clean Architecture"</span>, <span class="term-str">"MVVM"</span>],',
+                    '<span class="term-key">shipped</span>: <span class="term-str">"STARR Board, Fabinos, ORO Connect, VBJ, Tiybe, Caratcanvas.AI"</span>'
+                ],
+                ai: [
+                    '<span class="term-cmd">$ sadanand --stack ai-automation</span>',
+                    '<span class="term-key">models_apis</span>: [<span class="term-str">"Claude API"</span>, <span class="term-str">"Voice AI"</span>, <span class="term-str">"Gen-AI Imaging"</span>],',
+                    '<span class="term-key">automation</span>: <span class="term-str">"Puppeteer PDF &amp; ATS Resume Engines"</span>,',
+                    '<span class="term-key">shipped</span>: <span class="term-str">"Caratcanvas.AI, STARR AI, Jobwala.io"</span>'
+                ],
+                web: [
+                    '<span class="term-cmd">$ sadanand --stack fullstack-web</span>',
+                    '<span class="term-key">frontend</span>: [<span class="term-str">"Vue.js"</span>, <span class="term-str">"Vuetify"</span>, <span class="term-str">"HTML5/CSS3/JS"</span>, <span class="term-str">"Bootstrap"</span>],',
+                    '<span class="term-key">backend</span>: [<span class="term-str">"Node.js"</span>, <span class="term-str">"Express"</span>, <span class="term-str">"REST APIs"</span>, <span class="term-str">"RBAC"</span>],',
+                    '<span class="term-key">shipped</span>: <span class="term-str">"DMS Repository, Jobwala.io, KML Portal"</span>'
+                ],
+                cloud: [
+                    '<span class="term-cmd">$ sadanand --stack cloud-data</span>',
+                    '<span class="term-key">cloud</span>: [<span class="term-str">"AWS S3"</span>, <span class="term-str">"Firebase Auth"</span>, <span class="term-str">"Google Cloud"</span>],',
+                    '<span class="term-key">storage</span>: [<span class="term-str">"SQL"</span>, <span class="term-str">"Hive"</span>, <span class="term-str">"SharedPreferences"</span>, <span class="term-str">"Dio Sync"</span>],',
+                    '<span class="term-key">focus</span>: <span class="term-str">"Real-time cloud sync &amp; offline-first resilience"</span>'
+                ],
+                design: [
+                    '<span class="term-cmd">$ sadanand --stack design-qa-growth</span>',
+                    '<span class="term-key">design_qa</span>: [<span class="term-str">"Figma to Flutter"</span>, <span class="term-str">"Unit &amp; Widget Testing"</span>, <span class="term-str">"Code Reviews"</span>],',
+                    '<span class="term-key">web_growth</span>: [<span class="term-str">"WordPress"</span>, <span class="term-str">"Technical SEO"</span>, <span class="term-str">"Search Console"</span>, <span class="term-str">"Analytics"</span>],',
+                    '<span class="term-key">impact</span>: <span class="term-str">"-30% page load time | +20% organic traffic"</span>'
+                ]
+            };
+
+            tabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    var domain = tab.getAttribute('data-domain');
+                    tabs.forEach(function (t) { t.classList.remove('active'); });
+                    tab.classList.add('active');
+
+                    var lines = snippets[domain] || snippets.all;
+                    output.innerHTML = lines.map(function (line) {
+                        return '<div>' + line + '</div>';
+                    }).join('');
+
+                    cards.forEach(function (card) {
+                        var cardDomain = card.getAttribute('data-bento-domain');
+                        if (domain === 'all') {
+                            card.classList.remove('is-highlighted', 'is-dimmed');
+                        } else if (cardDomain === domain) {
+                            card.classList.add('is-highlighted');
+                            card.classList.remove('is-dimmed');
+                        } else {
+                            card.classList.remove('is-highlighted');
+                            card.classList.add('is-dimmed');
+                        }
+                    });
+                });
+            });
+        })();
 
         // ===== Hero Typewriter =====
         (function() {
